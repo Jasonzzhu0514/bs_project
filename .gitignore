@@ -1,0 +1,36 @@
+# OS / editor
+Thumbs.db
+.DS_Store
+*.log
+
+# VS Code
+.vscode/
+
+# Keil MDK / uVision user files
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+*.lnp
+*.sct.bak
+*.uvgui.*
+
+# Keil build outputs
+Listings/
+Objects/
+DebugConfig/
+*.axf
+*.bin
+*.crf
+*.d
+*.hex
+*.htm
+*.iex
+*.lib
+*.map
+*.o
+*.obj
+*.sbr
+
+# EDA auto backups
+eda_project/bs_project_backup/

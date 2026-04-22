@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - -xc
+    - -std=c99
+    - -DUSE_STDPERIPH_DRIVER
+    - -DSTM32F10X_MD
+    - -I./Start
+    - -I./Library
+    - -I./User
+    - -I./System
+    - -I./Hardware
